@@ -5,6 +5,8 @@
 
 #pragma once
 
+#include <memory>
+
 #include "PalApi.h"
 #include "PalDefs.h"
 

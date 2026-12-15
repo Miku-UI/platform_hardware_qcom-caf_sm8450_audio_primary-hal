@@ -37,6 +37,7 @@
 #include <stdlib.h>
 #include <unistd.h>
 #include <mutex>
+#include <memory>
 #include <vector>
 #include <set>
 #include <string>

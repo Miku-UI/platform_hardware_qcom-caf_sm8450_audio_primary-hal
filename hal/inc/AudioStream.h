@@ -48,8 +48,11 @@
 #include "PalDefs.h"
 #include <AudioExtn.h>
 #include <Lvacfs.h>
+#include <condition_variable>
+#include <memory>
 #include <mutex>
 #include <map>
+#include <vector>
 
 #define LOW_LATENCY_PLATFORM_DELAY (13*1000LL)
 #define DEEP_BUFFER_PLATFORM_DELAY (29*1000LL)
